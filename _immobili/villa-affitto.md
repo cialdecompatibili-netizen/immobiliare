@@ -13,4 +13,6 @@ preferito: true
 ordine: 2
 description: "Villa o singoli piani in affitto a Mentana, zona Mezzaluna."
 ---
-Villa con tre appartamenti e giardino a Mentana, zona Mezzaluna: si affitta intera o per singoli piani.
+Villa con tre appartamenti e giardino a Mentana, zona Mezzaluna, per un totale di 18 posti letto. Si affitta intera o per singoli piani.
+
+La villa è disponibile anche in vendita. Contattaci per il canone e per fissare una visita.

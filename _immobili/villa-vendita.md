@@ -13,4 +13,6 @@ preferito: true
 ordine: 1
 description: "Villa su tre piani con giardino a Mentana, zona Mezzaluna, con terreno agricolo."
 ---
-Villa su tre piani con giardino a Mentana, zona Mezzaluna, venduta con il terreno agricolo adiacente.
+Villa su tre piani con giardino a Mentana, zona Mezzaluna: 9 camere e 6 bagni. Si vende con il terreno agricolo adiacente di circa 600 m².
+
+La villa è disponibile anche in affitto, intera o per singoli piani. Contattaci per informazioni o per fissare una visita.
