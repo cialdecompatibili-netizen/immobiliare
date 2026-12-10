@@ -82,7 +82,7 @@
 @media(max-width:560px){.gc-grid,.gc-plat{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.gc *{transition:none!important}}
 
-/* IMMOBILIARENOMENTUM2: extra agenzia (schede immobili, passi, form valutazione, barra mobile). Colori solo da variabili --gc-*. */
+/* IMMOBILIARE: extra agenzia (schede immobili, passi, form valutazione, barra mobile). Colori solo da variabili --gc-*. */
 .im-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;flex-wrap:wrap;margin-bottom:2rem}
 .im-card{display:block;text-decoration:none;color:inherit}
 .im-ph{display:block;width:100%;height:clamp(220px,32vw,380px);object-fit:cover;border-radius:12px}

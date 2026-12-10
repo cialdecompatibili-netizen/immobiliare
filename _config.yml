@@ -27,7 +27,7 @@ languages: [it, en]
 #   dominio personalizzato (CNAME su GitHub Pages) > nome del repo. Qui NON si scrive.
 # description: testo SEO di default (meta description).
 # "brand" non e' piu' letto da nessuno: lasciato vuoto solo per compatibilita' con vecchi cloni/admin.
-brand: "Immobiliare Nomentum"
+brand: "Immobiliare"
 related_posts: 3
 # per_page = elementi per pagina in TUTTE le liste (admin e sito: blog, negozio, pagina categoria). Si cambia da admin > Impostazioni.
 # Il sito impagina con assets/js/paginazione.js (attributo data-per). Valori dell'admin: 10, 20, 50, 100, 200, 500.
@@ -42,7 +42,7 @@ search: true
 
 # SEO globale
 author:
-  name: "Immobiliare Nomentum"
+  name: "Immobiliare"
   avatar: "/assets/foto/blog/vendere-casa-mentana.jpg"
   bio: "Ti aiutiamo a comprare, vendere e finanziare casa tra Mentana, Monterotondo, Fonte Nuova e Roma nord-est. Scrivici per un appuntamento senza impegno o un colloquio online."
   bio_en: "We help you buy, sell and finance a home around Mentana, Monterotondo, Fonte Nuova and north-east Rome. Write to us for a no-obligation appointment or an online meeting."
