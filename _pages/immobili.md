@@ -13,6 +13,7 @@ GUIDA-SVILUPPO: elenco di TUTTI gli immobili (collection _immobili), filtrabili 
 {% assign im_all = site.immobili | sort: "ordine" %}
 {% assign im_cats = site.data["immobili-cat"] %}
 <style>
+#main .gc-wrap{max-width:var(--nz-wrap-max,1360px);margin:0 auto;padding:0 var(--nz-wrap-pad,1rem);box-sizing:border-box;width:100%}
 .im-filtri{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 .8rem}
 .im-filtri button{border:1px solid #cfd4da;background:#fff;color:inherit;border-radius:999px;padding:.4rem .95rem;font:inherit;font-size:14px;cursor:pointer}
 .im-filtri button[aria-pressed="true"]{background:#1d2733;color:#fff;border-color:#1d2733}
