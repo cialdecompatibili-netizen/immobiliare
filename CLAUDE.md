@@ -81,3 +81,7 @@ Lezioni dalla migrazione "pelletteria" -> "pelletteria2" (24/10/2026)
 - TEMA/COLORI: mai hex hardcoded (niente azzurri/teal/ghiaccio in menu.css, gaming.css, head/custom.html, layout): usare _data/tema.json (accent, accent_dark). Dopo il clone: cercare con grep i vecchi colori e sostituirli con la palette del nuovo sito.
 - HOME: sfondo hero = assets/images/*-hero.jpg referenziato in gaming.css (.ent-hero). Nei cloni sostituirlo con una texture a tema (esempio: automation/genera_texture.py di pelletteria2, Pillow+numpy) e cambiare logo con automation/genera_logo.py.
 - ORDINE CLONE: 1) tema.json 2) logo+texture 3) menu/categorie IT+EN 4) home/chi siamo 5) footer e segnaposto 6) commit+push+verifica online.
+
+## Cose che funzionano (10/12/2026)
+- Larghezza come il menu (blog, immobili): max-width:var(--nz-wrap-max,1360px);margin:0 auto;padding:0 var(--nz-wrap-pad,1rem);box-sizing:border-box. Mai contenitori piu' stretti.
+- Dopo il push le pagine possono dare 404 per un minuto: ricontrollare prima di correggere.
